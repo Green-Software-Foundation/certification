@@ -36,7 +36,10 @@ CHECKLIST (Y = present & adequate, N = missing, I = insufficient)
       platform delivers value (dashboards, ingestion, reporting
       workspaces). Counting method named (Supabase auth and
       activity audit logs) with an explicit definition of an
-      active user. Total stated (R = 10).
+      active user. Total stated (R = 10). Clarified after
+      review: count is activity-based; no separate exclusion of
+      staff, internal or test accounts was applied or documented.
+      R unchanged.
   4.  Energy and carbon intensity (E, I):                        Y
       Total energy 4.916 kWh. PUE stated per provider with
       source: Supabase 1.135 (CCF, AWS); Hostinger 1.58, labelled
@@ -58,7 +61,9 @@ CHECKLIST (Y = present & adequate, N = missing, I = insufficient)
       1 vCPU allocation per provider over 744 h. Per-component
       breakdown given. States that neither provider's hardware is
       documented as equivalent, and that a Dell R740 LCA was
-      considered and rejected (not provider-specific).
+      considered and rejected (not provider-specific). M = 0
+      sensitivity (81.72) added after review; not the certified
+      score.
   6.  Methodology and transparency:                              Y
       Calculation approach stated (cloud modelling from published
       provider specifications). Method described per SCI term.
@@ -87,6 +92,33 @@ If REVISION REQUESTED — items marked N or I with notes:
   the reserved-resource allocation used in Section 5. All items
   now Y.
 
+  Clarifications after review (no change to score). Three
+  points were raised with the applicant: (1) make the
+  uncertainty of the embodied-emissions proxy explicit; (2)
+  state how the score should be interpreted given fixed
+  infrastructure and a low user count; (3) confirm how the 10
+  active users were counted and whether staff, internal or test
+  accounts were excluded. Applicant response:
+  - (1) M = 0 sensitivity added to Sections 6 and 7: (817.24 +
+    0) / 10 = 81.72 gCO2eq per active user per month, against
+    the reference 171.28. Stated as illustrative only, not
+    implying actual embodied emissions are zero. Reference
+    calculation unchanged.
+  - (2) Interpretation row added to Section 7 limitations: the
+    score is a modelled estimate for a single reporting month
+    (1-31 October 2026), sensitive to the number of active
+    users; comparisons only valid with the same user count,
+    boundary and methodology.
+  - (3) Section 4 clarified: count is unique authenticated
+    accounts with at least one recorded activity in the period
+    (Supabase auth and activity records). No customer / staff /
+    internal / test classification was applied or documented;
+    the applicant does not claim such exclusions and makes no
+    retrospective adjustment. R = 10 retained.
+  Score, inputs and functional unit unchanged, so treated as a
+  clarification with no new objection period (as in
+  GSF-SUB-2026-0003).
+
 If REJECT — rationale:
 N/A — submission recommended for approval.
 
@@ -97,7 +129,8 @@ NOTES / PRECEDENT:
   0.007 kWh; Hostinger 2.512 W x 744 h x 1.58 = 2.953 kWh;
   E = 4.916 kWh. E x I = 598.72 + 218.52 = 817.24 g. M =
   2 x 447.80 = 895.60 g. SCI = 1,712.84 / 10 = 171.28. Both
-  sensitivities (270.66 and 139.94) also reconcile.
+  sensitivities (270.66 and 139.94) also reconcile, as does the
+  M = 0 sensitivity (817.24 / 10 = 81.72).
 - Shared hosting with no measured utilisation: the applicant
   attributes a reserved 1 vCPU-equivalent per provider and
   states this likely overstates its share. Possible precedent
@@ -113,7 +146,14 @@ NOTES / PRECEDENT:
   precedent entry alongside the one above.
 - Low R (10 users): the score is dominated by fixed
   infrastructure and will move sharply with usage. Disclosed by
-  the applicant.
+  the applicant, now with an explicit interpretation statement
+  limiting comparisons to equal user counts and consistent
+  boundaries and methods.
+- Active-user count does not distinguish customer from staff,
+  internal or test accounts; disclosed in Sections 4 and 7.
+  Possible precedent entry: an activity-based user count is
+  acceptable where the absence of account-type exclusions is
+  stated rather than implied.
 - Grid factors pre-date the measurement period (EEA data up to
   2022). Disclosed, with a 2024 sensitivity. Source and year
   description is now consistent throughout.
@@ -141,6 +181,8 @@ NOTES / PRECEDENT:
 - SWG notified 2026-11-17; 7-day objection period closes
   2026-11-24. Sign-off by SWG Chair / Executive
   Director required before certificate issue.
-- Certificate GSF-SCI-2026-00004: [TO COMPLETE: issue and
-  expiry dates once issued; update disclosure header to match].
+- Certificate GSF-SCI-2026-00004 issued 2026-12-04, valid until
+  2027-12-04. Disclosure header updated to match; published
+  disclosure includes the three post-review clarifications
+  (Sections 4, 6 and 7).
 ```
