@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Certificate ID** | GSF-SCI-2026-00004 |
-| **Date Issued** | 2026-12-08 |
-| **Valid Until** | 2027-12-08 |
+| **Date Issued** | 2026-12-04 |
+| **Valid Until** | 2027-12-04 |
 | **Certificate URL** | [View certificate](https://badges.greensoftware.foundation/awards/sci/gsf-sci-2026-00004) |
 | **Status** | Active |
 

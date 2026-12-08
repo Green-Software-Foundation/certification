@@ -181,8 +181,8 @@ NOTES / PRECEDENT:
 - SWG notified 2026-11-17; 7-day objection period closes
   2026-11-24. Sign-off by SWG Chair / Executive
   Director required before certificate issue.
-- Certificate GSF-SCI-2026-00004 issued 2026-12-08, valid until
-  2027-12-08. Disclosure header updated to match; published
+- Certificate GSF-SCI-2026-00004 issued 2026-12-04, valid until
+  2027-12-04. Disclosure header updated to match; published
   disclosure includes the three post-review clarifications
   (Sections 4, 6 and 7).
 ```
