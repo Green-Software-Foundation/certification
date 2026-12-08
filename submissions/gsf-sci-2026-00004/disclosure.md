@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Certificate ID** | GSF-SCI-2026-00004 |
-| **Date Issued** | [TO COMPLETE: YYYY-MM-DD] |
-| **Valid Until** | [TO COMPLETE: YYYY-MM-DD] |
+| **Date Issued** | 2026-12-08 |
+| **Valid Until** | 2027-12-08 |
 | **Certificate URL** | [View certificate](https://badges.greensoftware.foundation/awards/sci/gsf-sci-2026-00004) |
 | **Status** | Active |
 
@@ -82,6 +82,8 @@ Monthly active users represent how the platform delivers its core value (carbon 
 
 Authentication and activity records (Supabase audit logs) over the measurement period. An active user in the Supabase records is defined as any unique authenticated user account that performs at least one logged action or session sign-in within the measurement period.
 
+Active users are counted based on unique authenticated accounts with at least one recorded activity during the measurement period. The reported figure reflects the original activity-based count; no separate exclusion of staff, internal or test accounts was applied or documented.
+
 **Total units in measurement period:** 10 active users
 
 ---
@@ -147,6 +149,8 @@ Hardware component breakdown
 
 The Dell PowerEdge R740 LCA (8,640 kgCO2e, high uncertainty) was reviewed but not used, because it is not specific to the providers' hardware.
 
+The sensitivity analysis shows that excluding the exploratory embodied-emissions proxy (M = 0) would result in an SCI score of 81.72 gCO2eq per active user per month, compared with the reference estimate of 171.28 gCO2eq. This scenario is intended to illustrate the sensitivity of the result to the embodied-emissions assumption and does not imply that actual embodied emissions are zero. The original reference calculation remains unchanged.
+
 ---
 
 ## Section 7 — Methodology and Calculation
@@ -168,6 +172,9 @@ M = 447.80 + 447.80 = 895.60 gCO2eq
 R = 10 active users
 
 SCI = (E x I + M) / R = (817.24 + 895.60) / 10 = 171.28 gCO2eq per active user per month
+
+Sensitivity (M = 0, not the certified score):
+SCI = (817.24 + 0) / 10 = 81.72 gCO2eq per active user per month
 ```
 
 **Assumptions and limitations:**
@@ -180,11 +187,13 @@ SCI = (E x I + M) / R = (817.24 + 895.60) / 10 = 171.28 gCO2eq per active user p
 | Hostinger PUE (1.58) is an industry-average assumption, not provider-specific | No provider-published value available |
 | CCF AWS average CPU coefficients are used for both providers; memory is added for all allocated memory, whereas CCF applies a memory term only above a reference level | Generic, documented coefficients; effect small |
 | Grid factors are EEA values listed by CCF (gCO2e), covering years up to 2022. Sensitivity: with 2024 national figures (224 gCO2/kWh Ireland, EPA, CO2 only; 21.7 gCO2e/kWh France, RTE) the score would be 139.94 | Same source and unit used for both sites; alternative disclosed |
-| Embodied emissions are an exploratory proxy (2021 CCF factor for AWS t4g.large, converted per vCPU); not provider-specific | Closest documented factor; disclosed for review |
+| Embodied emissions are an exploratory proxy (2021 CCF factor for AWS t4g.large, converted per vCPU); not provider-specific. Sensitivity: with M = 0 the score would be 81.72 gCO2eq per active user per month, compared with the reference estimate of 171.28; this illustrates the sensitivity to the embodied-emissions assumption and does not imply that actual embodied emissions are zero | Closest documented factor; disclosed for review. The reference calculation remains unchanged |
 | Internet delivery of traffic (reported below 1 GB) is excluded; at an order of magnitude of 0.1 kWh/GB it would add about 1% to the total | CCF does not cover end-user traffic |
 | Storage energy (below 1 gCO2e per month at plan caps) is not added | Negligible effect, disclosed |
 | Third-party AI/OCR APIs and end-user devices are not quantified | No attributable data available; disclosed, not assumed zero |
 | Low user count (10): the score is dominated by fixed infrastructure | Re-measured each period as usage changes |
+| Interpretation of the score: the reported SCI score of 171.28 gCO2eq per active user per month is a modeled estimate based on documented assumptions, resource-allocation estimates and proxy factors, rather than a direct measurement of actual energy consumption or emissions. It covers a single reporting month (1–31 October 2026). Since infrastructure-related emissions are largely fixed within the modeled system boundary, the resulting score is sensitive to changes in the number of active users | Comparisons with other submissions or across reporting periods should only be made when the number of active users is the same, with consistent system boundaries and calculation methodologies |
+| Active-user classification: the count is activity-based (unique authenticated accounts with at least one recorded activity in the period); no separate classification of customer, staff, internal or test accounts was applied or documented | No retrospective adjustment; R = 10 as originally calculated. See Section 4 |
 
 ---
 
