@@ -7,7 +7,7 @@ Submission ID:    GSF-SUB-2026-0004
 Reviewer:         Kirsty Du Plessis
 Review Date:      2026-11-16 (submission received 2026-11-08,
                   signed 2026-11-08; assigned 2026-11-10)
-Time Spent:       0.5 hours
+Time Spent:       1.0 hour
 
 CHECKLIST (Y = present & adequate, N = missing, I = insufficient)
 
